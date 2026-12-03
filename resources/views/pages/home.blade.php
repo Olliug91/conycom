@@ -104,7 +104,7 @@
                             En Conycom construimos ecosistemas de software empresariales (SaaS, ERPs, Middleware) que reemplazan la complejidad por fluidez. Nos especializamos en orquestar el ecosistema de Laravel para soportar operaciones críticas.
                         </p>
                         <p>
-                            Aprovechamos la potencia del **TALL Stack** (Tailwind, Alpine, Laravel, Livewire) para modernizar infraestructuras anticuadas y sincronizar sistemas desconectados con una precisión de relojería suiza.
+                            Aprovechamos la potencia del <strong class="text-white font-semibold">TALL Stack</strong> (Tailwind, Alpine, Laravel, Livewire) para modernizar infraestructuras anticuadas y sincronizar sistemas desconectados con una precisión de relojería suiza.
                         </p>
                     </div>
                 </div>
@@ -190,14 +190,17 @@
         </div>
     </section>
 
+    <!-- Section: Ecosistema de Servicios Satélite (Spec-022) -->
+    <x-satellite-ecosystem section-number="03" background="bg-white" />
+
     <!-- Section: Ecosistema de Precisión y Automatización (Spec-010 V2) -->
-    <section class="py-24 bg-white border-b border-brand-dark/5 relative overflow-hidden">
+    <section class="py-24 bg-corporate-gray/40 border-b border-brand-dark/5 relative overflow-hidden">
         <!-- Technical Grid Background -->
         <div class="absolute inset-0 opacity-[0.02] pointer-events-none" style="background-image: radial-gradient(#000 0.5px, transparent 0.5px); background-size: 20px 20px;"></div>
         
         <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
             <div class="text-center mb-24 space-y-4">
-                <span class="text-[10px] font-mono uppercase tracking-[0.4em] text-[#706f6c]">03 // Metodología</span>
+                <span class="text-[10px] font-mono uppercase tracking-[0.4em] text-[#706f6c]">04 // Metodología</span>
                 <h2 class="text-4xl md:text-5xl font-bold tracking-tighter uppercase text-brand-dark">INGENIERÍA DE CICLO COMPLETO</h2>
                 <div class="h-1 w-12 bg-brand-dark mx-auto mt-6"></div>
             </div>
@@ -251,7 +254,7 @@
                     </div>
                 </div>
 
-                <!-- Pillar 4: Automation (NEW) -->
+                <!-- Pillar 4: IA & Automation (Spec-022) -->
                 <div class="flex gap-8 group">
                     <div class="w-16 h-16 shrink-0 border border-brand-dark/10 flex items-center justify-center group-hover:bg-brand-dark group-hover:text-white transition-all duration-500">
                         <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -259,10 +262,10 @@
                         </svg>
                     </div>
                     <div class="space-y-4">
-                        <h3 class="text-xl font-bold tracking-tight text-brand-dark uppercase">Orquestación Automatizada</h3>
+                        <h3 class="text-xl font-bold tracking-tight text-brand-dark uppercase">IA &amp; Automatización</h3>
                         <p class="text-brand-dark/60 text-sm leading-relaxed font-sans max-w-sm">
-                            <span class="font-bold text-brand-dark text-[10px] block mb-1 uppercase tracking-wider">Integración con n8n</span>
-                            Automatizamos sus procesos de negocio conectando su núcleo Laravel con herramientas externas (CRM, Slack, AI) a través de flujos inteligentes.
+                            <span class="font-bold text-brand-dark text-[10px] block mb-1 uppercase tracking-wider">Consultoría IA · Agentes · n8n</span>
+                            Implementamos IA segura (RGPD) y pequeños desarrollos de automatización para empresas y pymes, conectando su ERP, CRM y flujos diarios sin fricción.
                         </p>
                     </div>
                 </div>
@@ -278,7 +281,7 @@
         <div class="max-w-7xl mx-auto px-6 lg:px-8">
             <div class="flex flex-col md:flex-row justify-between items-start mb-24 gap-12">
                 <div class="max-w-xl">
-                    <span class="text-[10px] font-mono uppercase tracking-[0.4em] text-[#706f6c] mb-6 block">04 // Continuidad</span>
+                    <span class="text-[10px] font-mono uppercase tracking-[0.4em] text-[#706f6c] mb-6 block">05 // Continuidad</span>
                     <h2 class="text-4xl md:text-6xl font-black tracking-tighter leading-none uppercase text-brand-dark mb-8">
                         28 AÑOS DE <br>
                         <span class="text-[#706f6c]">INGENIERÍA REAL.</span>
@@ -301,7 +304,7 @@
                             <div class="w-3 h-3 bg-brand-dark rounded-full my-6 hidden md:block border-4 border-white ring-1 ring-brand-dark mx-auto md:mx-0"></div>
                             <h3 class="text-lg font-bold tracking-tight uppercase mb-4">Los Cimientos</h3>
                             <p class="text-sm text-brand-dark/60 font-sans leading-relaxed">
-                                Fundación de Conycom. Desarrollo de sistemas de gestión críticos bajo **Visual FoxPro**. Construyendo la base de la fiabilidad industrial.
+                                Fundación de Conycom. Desarrollo de sistemas de gestión críticos bajo <strong class="text-brand-dark font-semibold">Visual FoxPro</strong>. Construyendo la base de la fiabilidad industrial.
                             </p>
                         </div>
                     </div>
@@ -325,7 +328,7 @@
                             <div class="w-3 h-3 bg-brand-dark rounded-full my-6 hidden md:block border-4 border-white ring-1 ring-brand-dark"></div>
                             <h3 class="text-lg font-bold tracking-tight uppercase mb-4">Precisión Total</h3>
                             <p class="text-sm text-brand-dark/60 font-sans leading-relaxed">
-                                Liderando con **Laravel, Ionic y n8n**. Metodología **SDD** para una ejecución sin fricción y una automatización proactiva.
+                                Liderando con <strong class="text-brand-dark font-semibold">Laravel, IA Aplicada y Automatización</strong>. Metodología <strong class="text-brand-dark font-semibold">SDD</strong> para una ejecución sin fricción y plataformas SaaS especializadas.
                             </p>
                         </div>
                     </div>
@@ -340,7 +343,7 @@
         <div class="absolute inset-0 opacity-[0.03] pointer-events-none" style="background-image: linear-gradient(0deg, transparent 24%, #000 25%, #000 26%, transparent 27%, transparent 74%, #000 75%, #000 76%, transparent 77%, transparent), linear-gradient(90deg, transparent 24%, #000 25%, #000 26%, transparent 27%, transparent 74%, #000 75%, #000 76%, transparent 77%, transparent); background-size: 50px 50px;"></div>
         
         <div class="max-w-4xl mx-auto px-6 text-center space-y-12 relative z-10">
-            <div class="text-[10px] font-mono uppercase tracking-[0.4em] text-[#706f6c]">05 // Hablemos</div>
+            <div class="text-[10px] font-mono uppercase tracking-[0.4em] text-[#706f6c]">06 // Hablemos</div>
             <h2 class="text-5xl md:text-8xl font-black tracking-tighter uppercase leading-none">IMPULSAMOS <br> SU ÉXITO.</h2>
             <p class="text-brand-dark/60 font-sans text-lg max-w-xl mx-auto leading-relaxed">
                 ¿Preparado para llevar su infraestructura digital al siguiente nivel? Diseñamos el camino, construimos la solución y le acompañamos en el crecimiento.

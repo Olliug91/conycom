@@ -1,10 +1,10 @@
 @extends('layouts.app')
 
-@section('title', 'Servicios IT y Consultoría Enterprise')
+@section('title', 'Servicios IT, Consultoría IA y Automatización Enterprise')
 
 @push('meta')
-    <meta property="og:description" content="Infraestructura IT, desarrollo Laravel de alta gama y consultoría estratégica para sistemas críticos de negocio. Profesionalidad desde 1996.">
-    <meta name="twitter:description" content="Infraestructura IT, desarrollo Laravel de alta gama y consultoría estratégica para sistemas críticos de negocio.">
+    <meta property="og:description" content="Consultoría e implementación de IA y automatización para empresas, desarrollo Laravel a medida, Middleware B2B y plataformas SaaS. Ingeniería de precisión desde 1996.">
+    <meta name="twitter:description" content="Consultoría e implementación de IA y automatización para empresas, desarrollo Laravel a medida y sistemas críticos de negocio.">
 @endpush
 
 @section('content')
@@ -12,13 +12,68 @@
     <header class="bg-black pt-40 pb-20 relative overflow-hidden text-center">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <h1 class="text-6xl font-black text-white tracking-tighter uppercase mb-4">SOLUCIONES</h1>
-            <p class="text-xl text-gray-500 max-w-2xl mx-auto font-light italic">Tres décadas transformando infraestructuras críticas.</p>
+            <p class="text-xl text-gray-500 max-w-2xl mx-auto font-light italic">Tres décadas transformando infraestructuras críticas e impulsando la automatización con IA.</p>
         </div>
     </header>
 
-    <!-- Services Grid B/N -->
-    <section class="py-32 bg-white">
-        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <!-- Services Section B/N -->
+    <section class="py-24 lg:py-32 bg-white border-b border-brand-dark/5">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 space-y-12">
+            <!-- Featured Service: Consultoría IA & Automatización Empresarial (Spec-022) -->
+            <div class="bg-brand-dark text-white border border-brand-dark p-8 lg:p-14 relative overflow-hidden">
+                <div class="absolute inset-0 opacity-[0.06] pointer-events-none" style="background-image: radial-gradient(#fff 0.5px, transparent 0.5px); background-size: 20px 20px;"></div>
+
+                <div class="relative z-10 space-y-10">
+                    <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 border-b border-white/10 pb-10">
+                        <div class="space-y-4 max-w-2xl">
+                            <div class="flex items-center gap-4">
+                                <span class="text-[10px] font-mono uppercase tracking-[0.3em] text-white/50">01 // Línea Estratégica · Destacado</span>
+                                <div class="h-px w-12 bg-white/20"></div>
+                            </div>
+                            <h2 class="text-3xl md:text-5xl font-black tracking-tighter uppercase leading-[0.95]">
+                                CONSULTORÍA IA &amp; <br>
+                                <span class="text-white/50">AUTOMATIZACIÓN EMPRESARIAL</span>
+                            </h2>
+                            <p class="text-white/75 text-base leading-relaxed font-sans">
+                                Implementamos inteligencia artificial práctica, segura y orientada a retorno real en empresas y pymes. Eliminamos tareas manuales repetitivas y conectamos sus procesos sin exponer sus datos corporativos.
+                            </p>
+                        </div>
+
+                        <div class="shrink-0">
+                            <a href="{{ route('contacto') }}" class="inline-block px-8 py-4 bg-white text-brand-dark text-[10px] font-mono font-bold uppercase tracking-[0.25em] hover:bg-white/90 transition-all">
+                                Evaluar Proyecto IA →
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div class="border border-white/10 bg-white/5 p-6 lg:p-8 space-y-4">
+                            <span class="text-[10px] font-mono uppercase tracking-[0.25em] text-white/50">01.A // Privacidad &amp; Cumplimiento</span>
+                            <h3 class="text-xl font-bold tracking-tight uppercase">IA Segura &amp; Cerebro Corporativo</h3>
+                            <p class="text-sm text-white/70 leading-relaxed font-sans">
+                                Despliegue de entornos de IA privados (corporativos o 100% locales) adaptados al RGPD para consultar documentación interna, generar informes y asistir a su equipo sin fuga de información sensible.
+                            </p>
+                        </div>
+
+                        <div class="border border-white/10 bg-white/5 p-6 lg:p-8 space-y-4">
+                            <span class="text-[10px] font-mono uppercase tracking-[0.25em] text-white/50">01.B // Retorno Rápido Pymes</span>
+                            <h3 class="text-xl font-bold tracking-tight uppercase">Automatización Pragmática para Pymes</h3>
+                            <p class="text-sm text-white/70 leading-relaxed font-sans">
+                                Pequeños desarrollos ágiles y competitivos en coste: agentes inteligentes, procesamiento automático de documentos y flujos conectados a su correo, CRM o ERP que ahorran horas desde la primera semana.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="flex flex-wrap items-center gap-x-8 gap-y-3 pt-4 border-t border-white/10 text-[10px] font-mono uppercase tracking-[0.2em] text-white/50">
+                        <span class="text-white">IA Privada RGPD</span>
+                        <span>Agentes &amp; Flujos</span>
+                        <span>Integración ERP / CRM</span>
+                        <span>Despliegue Ágil Pymes</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Core Engineering Grid -->
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8">
                 <!-- Service 1: Laravel & APIs -->
                 <div class="group p-8 border border-brand-dark/5 hover:border-brand-dark transition-all duration-500">
@@ -87,8 +142,11 @@
         </div>
     </section>
 
+    <!-- Ecosistema de Servicios Satélite (Spec-022) -->
+    <x-satellite-ecosystem section-number="02" background="bg-corporate-light" />
+
     <!-- CTA Final B/N -->
-    <section class="py-32 bg-corporate-light border-t border-black/5">
+    <section class="py-32 bg-white border-t border-black/5">
         <div class="max-w-4xl mx-auto px-4 text-center">
             <h2 class="text-5xl font-black tracking-tighter mb-8 italic">¿NECESTA UN ANÁLISIS?</h2>
             <div class="mt-12">

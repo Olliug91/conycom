@@ -72,4 +72,78 @@ return [
             'linkedin' => 'https://www.linkedin.com/in/bel%C3%A9n-garc%C3%ADa-miranda-14060212/',
         ],
     ],
+
+    /*
+    |--------------------------------------------------------------------------
+    | Satellite Services & Vertical Ecosystem (Spec-022)
+    |--------------------------------------------------------------------------
+    */
+    'satellites' => [
+        [
+            'code' => 'SAT/01',
+            'badge' => 'Suscripción // Nuevo',
+            'name' => 'Licita Valencia',
+            'tagline' => 'Inteligencia en Licitaciones Públicas',
+            'description' => 'Servicio de suscripción con alertas tempranas y filtrado inteligente de licitaciones públicas. Detecta oportunidades de contratación relevantes para tu empresa sin perder horas rastreando boletines.',
+            'url' => 'https://licita-valencia.es/',
+            'display_url' => 'licita-valencia.es',
+            'external' => true,
+            'tags' => ['#Licitaciones', '#Suscripción', '#Alertas'],
+        ],
+        [
+            'code' => 'SAT/02',
+            'badge' => 'SaaS // Competiciones',
+            'name' => 'KX Compete',
+            'tagline' => 'SaaS de Gestión de Competiciones',
+            'description' => 'Plataforma SaaS dedicada exclusivamente a la organización de campeonatos deportivos: inscripciones, pesajes, sorteos, control de tatamis en tiempo real, scoring y retransmisión en vivo.',
+            'url' => 'https://kxcompete.com/',
+            'display_url' => 'kxcompete.com',
+            'external' => true,
+            'tags' => ['#SaaS', '#Competiciones', '#RealTime'],
+        ],
+        [
+            'code' => 'SAT/03',
+            'badge' => 'Plataforma Integral',
+            'name' => 'Karate Xports',
+            'tagline' => 'ERP Federativo Completo',
+            'description' => 'Ecosistema completo para federaciones deportivas. Centraliza licencias, clubes, titulaciones, arbitraje, facturación y toda la operativa federativa junto con el motor de competiciones.',
+            'url' => 'https://karate-xports.conycom.com/',
+            'display_url' => 'karate-xports.conycom.com',
+            'external' => true,
+            'tags' => ['#ERP', '#Federaciones', '#Gestión'],
+        ],
+        [
+            'code' => 'SAT/04',
+            'badge' => 'SaaS // Clubes',
+            'name' => 'BasicSoft Club',
+            'tagline' => 'Gestión para Clubes y Asociaciones',
+            'description' => 'Software especializado en la operativa diaria de clubes deportivos, gimnasios y asociaciones: gestión de socios, cuotas, control de asistencia y comunicaciones automatizadas.',
+            'url' => 'https://basicsoftclub.es',
+            'display_url' => 'basicsoftclub.es',
+            'external' => true,
+            'tags' => ['#SaaS', '#Clubes', '#Asociaciones'],
+        ],
+        [
+            'code' => 'SAT/05',
+            'badge' => 'ERP // Pharma',
+            'name' => 'Top-Pharma ERP',
+            'tagline' => 'Distribución Mayorista Farmacéutica',
+            'description' => 'ERP Cloud de misión crítica validado en producción: trazabilidad unitaria FEFO, verificación instantánea SEVeM y servidor telemático Fedicom v3 de alta disponibilidad.',
+            'url' => 'https://top-pharma.es',
+            'display_url' => 'top-pharma.es',
+            'external' => true,
+            'tags' => ['#ERP', '#Fedicom_v3', '#SEVeM'],
+        ],
+        [
+            'code' => 'SAT/06',
+            'badge' => 'Consultoría // Activa',
+            'name' => 'Automatización IA Pymes',
+            'tagline' => 'Implementación Práctica de IA',
+            'description' => 'Desarrollos ágiles de automatización con IA y despliegues privados RGPD adaptados a pymes. Operativa directa desde Conycom mientras desplegamos su plataforma dedicada.',
+            'route' => 'contacto',
+            'display_url' => 'Solicitar diagnóstico',
+            'external' => false,
+            'tags' => ['#IA_Segura', '#Automatización', '#Pymes'],
+        ],
+    ],
 ];

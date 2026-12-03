@@ -66,9 +66,16 @@ class ProjectController extends Controller
             [
                 'id' => '009/KX',
                 'title' => 'KX Compete',
-                'description' => 'Solución integral para la gestión y organización de competiciones deportivas. Incluye funcionalidades para inscripciones, pesajes, sorteos, resultados, scoring y retransmisión en vivo.',
-                'link' => 'https://kxcompete.com',
+                'description' => 'Plataforma SaaS especializada exclusivamente en la gestión y organización de competiciones deportivas: inscripciones, pesajes, sorteos, scoring en vivo y retransmisión.',
+                'link' => 'https://kxcompete.com/',
                 'tags' => ['#SaaS', '#Sports', '#Competition'],
+            ],
+            [
+                'id' => '010/LV',
+                'title' => 'Licita Valencia',
+                'description' => 'Servicio de suscripción para la monitorización y alertas inteligentes de licitaciones públicas. Filtrado sectorial para detectar oportunidades de contratación sin esfuerzo manual.',
+                'link' => 'https://licita-valencia.es/',
+                'tags' => ['#SaaS', '#Licitaciones', '#Suscripción'],
             ],
         ];
     }
